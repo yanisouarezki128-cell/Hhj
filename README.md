@@ -3,3 +3,4 @@
 node -v
 npm -v
 npx -v
+Get-ChildItem "C:\Program Files\nodejs"
