@@ -4,3 +4,6 @@ node -v
 npm -v
 npx -v
 Get-ChildItem "C:\Program Files\nodejs"
+& "C:\Program Files\nodejs\node.exe" -v
+& "C:\Program Files\nodejs\npm.cmd" -v
+& "C:\Program Files\nodejs\npx.cmd" -v
